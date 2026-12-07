@@ -1,5 +1,13 @@
-__pycache__/
-*.py[cod]
-.venv/
-.pytest_cache/
+# Go binaries and test outputs
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+coverage.*
+__debug_bin*
+
+# OS
 .DS_Store

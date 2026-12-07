@@ -1,0 +1,23 @@
+{
+  "go.useLanguageServer": true,
+  "go.lintTool": "staticcheck",
+  "go.lintOnSave": "package",
+  "go.testFlags": [
+    "-v"
+  ],
+  "gopls": {
+    "staticcheck": true,
+    "ui.semanticTokens": true,
+    "analyses": {
+      "unusedparams": true,
+      "shadow": true
+    }
+  },
+  "[go]": {
+    "editor.insertSpaces": false,
+    "editor.formatOnSave": true,
+    "editor.codeActionsOnSave": {
+      "source.organizeImports": "explicit"
+    }
+  }
+}
